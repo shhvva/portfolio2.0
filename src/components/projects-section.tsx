@@ -54,9 +54,9 @@ const projects: Project[] = [
     icon: TvMinimalPlay,
     title: "YouTube Watch Party",
     description:
-      "One place for all coding platform accounts to track progress and ratings.",
+      "Users can watch a youtube video with synchronized video playback and controls built using web sockets.",
     status: "Completed",
-    technologies: ["NextJS", "TypeScript", "Authentication", "PostgreSQL"],
+    technologies: ["React", "JavaScript", "Web Sockets"],
     link: "https://github.com/shhvva/YTWatchparty",
   },
   {
